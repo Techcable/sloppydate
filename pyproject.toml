@@ -1,22 +1,21 @@
 [project]
-name = "placeholder"
-description = "${TPROJECT_DESC}"
+name = "sloppydate"
+description = "Date-time parsing that works for my use cases"
 readme = "README.md"
 requires-python = ">=3.12"
-license = "LicenseRef-placeholder"
+license = "Apache-2.0 OR MIT"
 authors = [{ name = "Techcable" }]
-keywords = ["placeholder", "template"]
+keywords = ["time", "datetime", "timezone", "iso8601"]
 classifiers = [
-    "Private :: No Classifiers Specified",
+    "Development Status :: 3 - Alpha",
+    "Private :: Alpha",
+    "Typing :: Typed",
 ]
-dependencies = [
-    "techcable.orderedset~=0.1",
-    "loguru~=0.7.3",
-]
+dependencies = []
 dynamic = ["version"]
 
 [project.urls]
-Source = "${TPROJECT_REPO_URL}"
+Source = "https://github.com/Techcable/sloppydate"
 
 [project.optional-dependencies]
 pydantic = ["pydantic~=2.0"]
@@ -65,7 +64,7 @@ sources = ["src"]
 # NOTE: Using a version file avoids some overhead
 #
 # This file is explicitly ignored by version control.
-version-file = "src/placeholder/_version.py"
+version-file = "src/techcable/sloppydate/_version.py"
 
 [tool.hatch.version]
 source = "vcs"
