@@ -5,7 +5,7 @@ readme = "README.md"
 requires-python = ">=3.12"
 license = "Apache-2.0 OR MIT"
 authors = [{ name = "Techcable" }]
-keywords = ["time", "datetime", "timezone", "iso8601"]
+keywords = ["datetime", "iso8601", "time", "timezone"]
 classifiers = [
     "Development Status :: 3 - Alpha",
     "Private :: Alpha",
