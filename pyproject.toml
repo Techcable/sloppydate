@@ -11,11 +11,16 @@ classifiers = [
     "Private :: Alpha",
     "Typing :: Typed",
 ]
-dependencies = []
+dependencies = [
+    "python-dateutil~=2.9",
+]
 dynamic = ["version"]
 
 [project.urls]
 Source = "https://github.com/Techcable/sloppydate"
+
+[project.scripts]
+sloppydate = "techcable.sloppydate.__main__:main"
 
 [project.optional-dependencies]
 pydantic = ["pydantic~=2.0"]
@@ -40,6 +45,7 @@ lint = [
 # type-only dependencies
 typing = [
     "typing_extensions>=4.6",
+    "types-python-dateutil~=2.9",
 ]
 dev = [
     { include-group = "ty" },
